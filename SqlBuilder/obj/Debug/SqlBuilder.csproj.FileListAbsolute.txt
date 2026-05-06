@@ -1,6 +1,0 @@
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\obj\Debug\SqlBuilder.csproj.AssemblyReference.cache
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\obj\Debug\SqlBuilder.csproj.CoreCompileInputs.cache
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\bin\Debug\SqlBuilder.dll
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\bin\Debug\SqlBuilder.pdb
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\obj\Debug\SqlBuilder.dll
-C:\Users\hardi\Downloads\SqlBuilderDemo\SqlBuilder\obj\Debug\SqlBuilder.pdb
