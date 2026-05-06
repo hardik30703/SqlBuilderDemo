@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SqlBuilder/SqlBuilder.csproj" />
+  <Project Path="SqlBuilderDemo/SqlBuilderDemo.csproj" />
+</Solution>
